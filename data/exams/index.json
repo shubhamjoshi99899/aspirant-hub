@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ssc_cgl_2025",
+    "slug": "ssc-cgl-2025",
+    "family": "SSC",
+    "name": "SSC CGL 2025",
+    "conductingBody": "Staff Selection Commission",
+    "cutoffDate": "2025-08-01",
+    "ageLimits": {
+      "GEN": 30,
+      "OBC": 33,
+      "SC": 35,
+      "ST": 35
+    },
+    "status": "UPCOMING",
+    "officialUrl": "https://ssc.nic.in",
+    "note": "Sample values based on recent SSC CGL notifications. Check the official notice for final limits.",
+    "imageUrl": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "ssc_chsl_2025",
+    "slug": "ssc-chsl-2025",
+    "family": "SSC",
+    "name": "SSC CHSL 2025",
+    "conductingBody": "Staff Selection Commission",
+    "cutoffDate": "2025-07-01",
+    "ageLimits": {
+      "GEN": 27,
+      "OBC": 30,
+      "SC": 32,
+      "ST": 32
+    },
+    "status": "UPCOMING",
+    "officialUrl": "https://ssc.nic.in",
+    "note": "Sample values based on typical CHSL limits with relaxations.",
+    "imageUrl": "https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "ssc_mts_2025",
+    "slug": "ssc-mts-2025",
+    "family": "SSC",
+    "name": "SSC MTS 2025",
+    "conductingBody": "Staff Selection Commission",
+    "cutoffDate": "2025-06-15",
+    "ageLimits": {
+      "GEN": 25,
+      "OBC": 28,
+      "SC": 30,
+      "ST": 30
+    },
+    "status": "OPEN",
+    "officialUrl": "https://ssc.nic.in",
+    "note": "Sample window for illustration. Confirm against the official notification.",
+    "imageUrl": "https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "upsc_cse_2025",
+    "slug": "upsc-cse-2025",
+    "family": "UPSC",
+    "name": "UPSC Civil Services Examination (CSE) 2025",
+    "conductingBody": "Union Public Service Commission",
+    "cutoffDate": "2025-08-01",
+    "ageLimits": {
+      "GEN": 32,
+      "OBC": 35,
+      "SC": 37,
+      "ST": 37
+    },
+    "status": "UPCOMING",
+    "officialUrl": "https://upsc.gov.in",
+    "note": "Sample age caps based on recent UPSC CSE patterns. Verify with the year's notification.",
+    "imageUrl": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "upsc_cds_2025",
+    "slug": "upsc-cds-2025",
+    "family": "UPSC",
+    "name": "UPSC Combined Defence Services (CDS) 2025",
+    "conductingBody": "Union Public Service Commission",
+    "cutoffDate": "2025-09-01",
+    "ageLimits": {
+      "GEN": 25,
+      "OBC": 28,
+      "SC": 30,
+      "ST": 30
+    },
+    "status": "UPCOMING",
+    "officialUrl": "https://upsc.gov.in",
+    "note": "Simplified age range for CDS entries. Always cross-check branch-wise limits.",
+    "imageUrl": "https://images.unsplash.com/photo-1471109880861-75cec67f8b68?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "ibps_po_2025",
+    "slug": "ibps-po-2025",
+    "family": "BANKING",
+    "name": "IBPS PO 2025",
+    "conductingBody": "Institute of Banking Personnel Selection",
+    "cutoffDate": "2025-08-01",
+    "ageLimits": {
+      "GEN": 30,
+      "OBC": 33,
+      "SC": 35,
+      "ST": 35
+    },
+    "status": "OPEN",
+    "officialUrl": "https://www.ibps.in",
+    "note": "Sample timeline aligned to recent IBPS PO cycles.",
+    "imageUrl": "https://images.unsplash.com/photo-1454165205744-3b78555e5572?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "ibps_clerk_2025",
+    "slug": "ibps-clerk-2025",
+    "family": "BANKING",
+    "name": "IBPS Clerk 2025",
+    "conductingBody": "Institute of Banking Personnel Selection",
+    "cutoffDate": "2025-07-01",
+    "ageLimits": {
+      "GEN": 28,
+      "OBC": 31,
+      "SC": 33,
+      "ST": 33
+    },
+    "status": "UPCOMING",
+    "officialUrl": "https://www.ibps.in",
+    "note": "Sample age caps for quick checks. Refer to the official notification.",
+    "imageUrl": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "sbi_po_2025",
+    "slug": "sbi-po-2025",
+    "family": "BANKING",
+    "name": "SBI PO 2025",
+    "conductingBody": "State Bank of India",
+    "cutoffDate": "2025-09-01",
+    "ageLimits": {
+      "GEN": 30,
+      "OBC": 33,
+      "SC": 35,
+      "ST": 35
+    },
+    "status": "UPCOMING",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "note": "Sample schedule; final dates appear in SBI's official advertisement.",
+    "imageUrl": "https://images.unsplash.com/photo-1434626881859-194d67b2b86f?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "rrb_ntpc_2025",
+    "slug": "rrb-ntpc-2025",
+    "family": "RAILWAYS",
+    "name": "RRB NTPC 2025",
+    "conductingBody": "Railway Recruitment Boards",
+    "cutoffDate": "2025-06-01",
+    "ageLimits": {
+      "GEN": 33,
+      "OBC": 36,
+      "SC": 38,
+      "ST": 38
+    },
+    "status": "OPEN",
+    "officialUrl": "https://indianrailways.gov.in",
+    "note": "Sample age bands for Non-Technical Popular Categories.",
+    "imageUrl": "https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "rrb_group_d_2025",
+    "slug": "rrb-group-d-2025",
+    "family": "RAILWAYS",
+    "name": "RRB Group D 2025",
+    "conductingBody": "Railway Recruitment Boards",
+    "cutoffDate": "2025-06-15",
+    "ageLimits": {
+      "GEN": 33,
+      "OBC": 36,
+      "SC": 38,
+      "ST": 38
+    },
+    "status": "UPCOMING",
+    "officialUrl": "https://indianrailways.gov.in",
+    "note": "Sample values. Check level-wise limits in the official notice.",
+    "imageUrl": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80"
+  }
+]
